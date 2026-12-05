@@ -18,7 +18,7 @@ include:
     shield: temper_left dongle
     artifact-name: temper_dongle
     snippet: studio-rpc-usb-uart
-    cmake-args: *cmake-args
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y
   - board: nice_nano@2//zmk
     shield: temper_left nice_view_adapter nice_view
     artifact-name: temper_left_peripheral
