@@ -12,6 +12,8 @@ manifest:
       url-base: https://github.com/rloutier
     - name: rschenk
       url-base: https://github.com/rschenk
+    - name: niiico69
+      url-base: https://github.com/niiico69
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
       # 1. to pin the version of ZMK, so we’re not caught off guard by breaking changes
@@ -63,5 +65,11 @@ manifest:
     - name: zmk-keyboard-re-gret
       remote: rschenk
       revision: main
+      # Dongle: turns any split shield into a dongle-centered keyboard
+      # (see build.yaml, e.g. `shield: temper_left dongle`)
+    - name: zmk-dongle
+      remote: niiico69
+      revision: e77540e9c65a860be2dc51b1fcac288c20d2cc92
+
   self:
     path: config
