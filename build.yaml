@@ -13,7 +13,7 @@ include:
     shield: temper_right nice_view_adapter nice_view
     artifact-name: temper_right
 
-
+  # Temper chocofi avec dongle
   - board: nice_nano@2//zmk
     shield: temper_left dongle
     artifact-name: temper_dongle
@@ -22,8 +22,24 @@ include:
   - board: nice_nano@2//zmk
     shield: temper_left nice_view_adapter nice_view
     artifact-name: temper_left_peripheral
-    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIg_ZMK_SPLIT_ROLE_CENTRAL=n
 
+  # Temper chocofi avec multidongle
+  - board: nice_nano@2//zmk
+    shield: temper_left nice_view_adapter nice_view_art
+    artifact-name: temper_left_peripheral_dual
+    cmake-args: >-
+      -DCONFIG_ZMK_SPLIT=y
+      -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+      -DCONFIG_ZMK_DUAL_MODE_LAYER_DISPLAY=y
+      -DCONFIG_NICE_VIEW_ART_PERIPHERAL_DONGLE=y
+  - board: nice_nano@2//zmk
+    shield: temper_left dongle
+    artifact-name: temper_dongle_dual
+    cmake-args: >-
+      -DCONFIG_ZMK_STUDIO=y
+      -DCONFIG_ZMK_POINTING=y
+      -DCONFIG_ZMK_DUAL_MODE_LAYER_RELAY=y
   ###
   # Resets
   ##

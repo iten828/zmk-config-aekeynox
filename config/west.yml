@@ -14,6 +14,9 @@ manifest:
       url-base: https://github.com/rschenk
     - name: niiico69
       url-base: https://github.com/niiico69
+    - name: appleboblin
+      url-base: https://github.com/appleboblin
+
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
       # 1. to pin the version of ZMK, so we’re not caught off guard by breaking changes
@@ -70,6 +73,12 @@ manifest:
     - name: zmk-dongle
       remote: niiico69
       revision: e77540e9c65a860be2dc51b1fcac288c20d2cc92
+    - name: zmk-dual-mode        # relaie le layer du central vers le peripheral
+      remote: appleboblin
+      revision: main
+    - name: nice-view-art        # écran nice!view custom (profils BT, layer, batterie, icône dongle)
+      remote: appleboblin
+      revision: main
 
   self:
     path: config
