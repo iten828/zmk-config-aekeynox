@@ -19,6 +19,11 @@ manifest:
       url-base: https://github.com/mctechnology17
     - name: eg0n
       url-base: https://github.com/eg0n
+# Nice View Gem
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+    - name: m165437 #new entry
+      url-base: https://github.com/M165437 #new entry
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
       # 1. to pin the version of ZMK, so we’re not caught off guard by breaking changes
@@ -84,8 +89,12 @@ manifest:
       remote: mctechnology17
       revision: zmk-v0.4
     # pour passer les split en 2.4gHz
-    - name: zmk-split-esb          # ← le name du projet (dépôt)
-      remote: eg0n                 # ← le remote déclaré au-dessus
+    - name: zmk-split-esb
+      remote: eg0n
       revision: main
+    # Nice View Gem
+    - name: nice-view-gem #new entry
+      remote: m165437 #new entry
+      revision: main #new entry
   self:
     path: config
