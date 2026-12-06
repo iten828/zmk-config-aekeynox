@@ -19,8 +19,10 @@ manifest:
       url-base: https://github.com/appleboblin
     - name: mctechnology17
       url-base: https://github.com/mctechnology17
-    - name: badjeff
-      url-base: https://github.com/badjeff
+#    - name: badjeff
+#      url-base: https://github.com/badjeff
+    - name: eg0n
+      url-base: https://github.com/eg0n
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
       # 1. to pin the version of ZMK, so we’re not caught off guard by breaking changes
@@ -85,10 +87,12 @@ manifest:
       remote: mctechnology17
       revision: zmk-v0.4
     # pour passer les split en 2.4gHz
-    - name: zmk-feature-split-esb
-      remote: badjeff
-      revision: zmk-0.4
-
+#    - name: zmk-feature-split-esb
+#      remote: badjeff
+#      revision: zmk-0.4
+    - name: zmk-split-esb          # ← le name du projet (dépôt)
+      remote: eg0n                 # ← le remote déclaré au-dessus
+      revision: main
 
     - name: nice-view-art        # écran nice!view custom (profils BT, layer, batterie, icône dongle)
       remote: appleboblin
