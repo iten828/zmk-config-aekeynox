@@ -37,7 +37,7 @@ include:
   # Temper chocofi avec dongle zmk-split-display view
 #  - board: nice_nano@2//zmk
 #    shield: temper_left nice_view_adapter nice_view
-#   artifact-name: temper_left_peripheral_split
+#    artifact-name: temper_left_peripheral_split
 #    cmake-args: >-
 #      -DCONFIG_ZMK_SPLIT=y
 #      -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
