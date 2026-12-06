@@ -43,6 +43,7 @@ include:
       -DCONFIG_ZMK_PERIPHERAL_STATUS_SYNC_HID_INDICATORS=y
       -DCONFIG_NICE_OLED_WIDGET_LAYER_PERIPHERAL=y
       -DCONFIG_NICE_OLED_WIDGET_PROFILE_PERIPHERAL=y
+
   - board: nice_nano@2//zmk
     shield: temper_right nice_view_adapter nice_view
     artifact-name: temper_right_peripheral
