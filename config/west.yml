@@ -19,8 +19,6 @@ manifest:
       url-base: https://github.com/appleboblin
     - name: mctechnology17
       url-base: https://github.com/mctechnology17
-#    - name: badjeff
-#      url-base: https://github.com/badjeff
     - name: eg0n
       url-base: https://github.com/eg0n
   projects:
@@ -74,6 +72,7 @@ manifest:
     - name: zmk-keyboard-re-gret
       remote: rschenk
       revision: main
+
       # Dongle: turns any split shield into a dongle-centered keyboard
       # (see build.yaml, e.g. `shield: temper_left dongle`)
     - name: zmk-dongle
@@ -87,18 +86,8 @@ manifest:
       remote: mctechnology17
       revision: zmk-v0.4
     # pour passer les split en 2.4gHz
-#    - name: zmk-feature-split-esb
-#      remote: badjeff
-#      revision: zmk-0.4
     - name: zmk-split-esb          # ← le name du projet (dépôt)
       remote: eg0n                 # ← le remote déclaré au-dessus
-      revision: main
-
-    - name: nice-view-art        # écran nice!view custom (profils BT, layer, batterie, icône dongle)
-      remote: appleboblin
-      revision: main
-    - name: zmk-dual-mode        # relaie le layer du central vers le peripheral
-      remote: appleboblin
       revision: main
   self:
     path: config
