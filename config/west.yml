@@ -19,9 +19,6 @@ manifest:
       url-base: https://github.com/appleboblin
     - name: mctechnology17
       url-base: https://github.com/mctechnology17
-    - name: zmk-nice-oled
-      remote: mctechnology17
-      revision: zmk-v0.4
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
       # 1. to pin the version of ZMK, so we’re not caught off guard by breaking changes
