@@ -81,7 +81,7 @@ manifest:
      # support nice_oled and nice_epaper
     - name: zmk-nice-oled
       remote: mctechnology17
-      revision: main
+      revision: zmk-v0.4
     - name: zmk-peripheral-status-sync
       remote: mctechnology17
       revision: zmk-v0.4
