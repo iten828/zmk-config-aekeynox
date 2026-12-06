@@ -24,6 +24,9 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: m165437 #new entry
       url-base: https://github.com/M165437 #new entry
+# slide show
+    - name: galvanical
+      url-base: https://github.com/Galvanical
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
       # 1. to pin the version of ZMK, so we’re not caught off guard by breaking changes
@@ -92,9 +95,14 @@ manifest:
     - name: zmk-split-esb
       remote: eg0n
       revision: main
-    # Nice View Gem
-    - name: nice-view-gem #new entry
-      remote: m165437 #new entry
-      revision: main #new entry
+    # Nice View Gem - impacte la consommation de la batterie
+    # s’utiliser en remplaçant nice_view par nice_view_gem dans build.yaml.
+    - name: nice-view-gem
+      remote: m165437
+      revision: main
+    # Slide show
+    - name: hammerbeam-slideshow
+      remote: galvanical
+      revision: main
   self:
     path: config
