@@ -81,9 +81,8 @@ manifest:
     - name: nice-view-art        # écran nice!view custom (profils BT, layer, batterie, icône dongle)
       remote: appleboblin
       revision: main
-    - name: zmk-split-display-view # autre version
+    - name: zmk-split-display-view
       remote: cjpeterein
       revision: main
-
   self:
     path: config
