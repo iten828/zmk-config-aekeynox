@@ -88,7 +88,7 @@ manifest:
     - name: zmk-nice-oled
       remote: mctechnology17
       revision: zmk-v0.4
-     # Display central information on peripheral display
+
     - name: zmk-peripheral-status-sync
       remote: mctechnology17
       revision: zmk-v0.4
@@ -106,4 +106,4 @@ manifest:
       remote: galvanical
       revision: main
   self:
-    path: config
+    prth: config
