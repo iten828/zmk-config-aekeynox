@@ -106,4 +106,4 @@ manifest:
       remote: galvanical
       revision: main
   self:
-    prth: config
+    path: config
