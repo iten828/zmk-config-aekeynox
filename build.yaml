@@ -18,7 +18,7 @@ include:
     shield: temper_left dongle
     artifact-name: temper_dongle
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y -DCONFIG_ZMK_PERIPHERAL_STATUS_SYNC_PROFILE=y -DCONFIG_ZMK_PERIPHERAL_STATUS_SYNC_LAYER=y -DCONFIG_ZMK_SPLIT_ESB=y -DCONFIG_ZMK_SPLIT_BLE=n -DCONFIG_ZMK_SPLIT_WIRED=n -DCONFIG_ZMK_BLE=y -DCONFIG_ZMK_SPLIT_ESB_PERIPHERAL_COUNT=2
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y -DCONFIG_ZMK_PERIPHERAL_STATUS_SYNC_PROFILE=y -DCONFIG_ZMK_PERIPHERAL_STATUS_SYNC_LAYER=y -DCONFIG_ZMK_SPLIT_ESB=y -DCONFIG_ZMK_SPLIT_BLE=n -DCONFIG_ZMK_SPLIT_WIRED=n -DCONFIG_ZMK_BLE=y
   - board: nice_nano@2//zmk
     shield: temper_left nice_view_adapter nice_epaper
     artifact-name: temper_left_peripheral
