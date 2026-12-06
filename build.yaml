@@ -34,25 +34,7 @@ include:
     artifact-name: temper_dongle_dual
     cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y -DCONFIG_ZMK_DUAL_MODE_LAYER_RELAY=y
 
-  # Temper chocofi avec dongle zmk-split-display view
-#  - board: nice_nano@2//zmk
-#    shield: temper_left nice_view_adapter nice_view
-#    artifact-name: temper_left_peripheral_split
-#    cmake-args: >-
-#      -DCONFIG_ZMK_SPLIT=y
-#      -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
-#      -DCONFIG_ZMK_DISPLAY=y
-#      -DCONFIG_NICE_VIEW_WIDGET_STATUS=n
-#      -DCONFIG_ZMK_SPLIT_DISPLAY_VIEW=y
-#  - board: nice_nano@2//zmk
-#    shield: temper_left dongle
-#    artifact-name: temper_dongle_split
-#    snippet: studio-rpc-usb-uart
-#    cmake-args: >-
-#      -DCONFIG_ZMK_STUDIO=y
-#      -DCONFIG_ZMK_POINTING=y
-#      -DCONFIG_ZMK_SPLIT_DISPLAY_VIEW=y
- ###
+  ###
   # Resets
   ##
 
