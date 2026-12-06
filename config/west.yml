@@ -92,7 +92,7 @@ manifest:
 
     - name: nice-view-art        # écran nice!view custom (profils BT, layer, batterie, icône dongle)
       remote: appleboblin
-      revision: zmk-0.4
+      revision: main
     - name: zmk-dual-mode        # relaie le layer du central vers le peripheral
       remote: appleboblin
       revision: main
