@@ -257,7 +257,7 @@
             label = "BT";
             display-name = "BT";
             bindings = <
-&to BASE_LAYER  &to EL_LAYER     &to GAME_LAYER &trans        &trans               &out (OUT_TOG) &trans      &trans     &trans     &trans
+&to BASE_LAYER  &to EL_LAYER     &to GAME_LAYER &trans        &trans               &out(OUT_TOG) &trans      &trans     &trans     &trans
 &bt BT_SEL 0    &bt BT_SEL 1     &bt BT_SEL 2   &bt BT_SEL 3  &bt BT_SEL 4         &kp LEFT     &kp DOWN    &kp UP     &kp RIGHT  &trans
 &bt BT_CLR      &rgb_ug RGB_TOG  &sys_reset     &bootloader   &studio_unlock       &trans       &bootloader &trans     &trans     &trans
                                  &trans         &trans        &trans               &trans       &trans      &trans
