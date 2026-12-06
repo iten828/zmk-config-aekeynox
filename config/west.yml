@@ -17,8 +17,8 @@ manifest:
       url-base: https://github.com/niiico69
     - name: appleboblin
       url-base: https://github.com/appleboblin
-    - name: cjpeterein
-      url-base: https://github.com/cjpeterein
+#    - name: cjpeterein
+#      url-base: https://github.com/cjpeterein
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
       # 1. to pin the version of ZMK, so we’re not caught off guard by breaking changes
@@ -81,8 +81,8 @@ manifest:
     - name: nice-view-art        # écran nice!view custom (profils BT, layer, batterie, icône dongle)
       remote: appleboblin
       revision: main
-    - name: zmk-split-display-view
-      remote: cjpeterein
-      revision: main
+#    - name: zmk-split-display-view
+#      remote: cjpeterein
+#      revision: main
   self:
     path: config
