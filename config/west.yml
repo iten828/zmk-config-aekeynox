@@ -19,6 +19,8 @@ manifest:
       url-base: https://github.com/appleboblin
     - name: mctechnology17
       url-base: https://github.com/mctechnology17
+    - name: badjeff
+      url-base: https://github.com/badjeff
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
       # 1. to pin the version of ZMK, so we’re not caught off guard by breaking changes
@@ -82,11 +84,16 @@ manifest:
     - name: zmk-peripheral-status-sync
       remote: mctechnology17
       revision: zmk-v0.4
+    # pour passer les split en 2.4gHz
+    - name: zmk-feature-split-esb
+      remote: badjeff
+      revision: zmk-0.4
 
-    - name: zmk-dual-mode        # relaie le layer du central vers le peripheral
-      remote: appleboblin
-      revision: main
+
     - name: nice-view-art        # écran nice!view custom (profils BT, layer, batterie, icône dongle)
+      remote: appleboblin
+      revision: zmk-0.4
+    - name: zmk-dual-mode        # relaie le layer du central vers le peripheral
       remote: appleboblin
       revision: main
   self:
