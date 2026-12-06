@@ -15,8 +15,8 @@ manifest:
 # divers essais en mode dongle
     - name: niiico69
       url-base: https://github.com/niiico69
-    - name: appleboblin
-      url-base: https://github.com/appleboblin
+#    - name: appleboblin
+#      url-base: https://github.com/appleboblin
     - name: mctechnology17
       url-base: https://github.com/mctechnology17
     - name: eg0n
@@ -89,5 +89,8 @@ manifest:
     - name: zmk-split-esb          # ← le name du projet (dépôt)
       remote: eg0n                 # ← le remote déclaré au-dessus
       revision: main
+#    - name: nice-view-art
+#      remote: appleboblin
+#      revision: main
   self:
     path: config
