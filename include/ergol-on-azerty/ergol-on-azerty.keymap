@@ -189,6 +189,7 @@
 //---------------------------------- TODO
     // 20. Ergol Greek layer  --
     //                        -- 1dk+g
+    // will need shift greek layer too…
     ergol_greek_layer {
             label = "Greek";
             display-name = "Greek";
