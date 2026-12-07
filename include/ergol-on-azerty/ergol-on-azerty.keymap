@@ -205,7 +205,7 @@
     ergol_currency_layer {
       display-name = "Currency";
       bindings = <
- &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &a01 K6 K5
+ &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &a1 K5 K7
  &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
  &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
                  &trans  &trans  &trans       &trans  &trans  &trans
