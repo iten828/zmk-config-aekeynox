@@ -187,7 +187,7 @@
         };
 
 //---------------------------------- TODO
-    // 18. Ergol Greek layer  --
+    // 20. Ergol Greek layer  --
     //                        -- 1dk+g
     ergol_greek_layer {
             label = "Greek";
@@ -200,12 +200,12 @@
             >;
         };
 //---------------------------------- TODO
-    // 19. Monetary layer --
+    // 21. Monetary layer --
     //                    -- SHIFT+ALTGR-p
     ergol_currency_layer {
       display-name = "Currency";
       bindings = <
- &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &a1 K5 K7
+ &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &a1xx K5 K7
  &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
  &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
                  &trans  &trans  &trans       &trans  &trans  &trans
@@ -214,7 +214,7 @@
 
 // Common layers -----------------------------------------------------------------------------------------------
 
-    // 20.Gaming layer -- WIP
+    // 22.Gaming layer -- WIP
     //                 --
     //                 --
     gaming_layer {
@@ -228,7 +228,7 @@
             >;
         };
 
-    // 21. Gaming NumRow layer -- WIP
+    // 23. Gaming NumRow layer -- WIP
     //                         --
     gaming_num_row_layer: gaming_num_row_layer {
       display-name = "NumRow";
@@ -240,7 +240,7 @@
       )>;
     };
 
-    // 22.  Gaming NavNum layer -- WIP
+    // 24..  Gaming NavNum layer -- WIP
     //                          --
     gaming_nav_num_layer: gaming_nav_num_layer {
       display-name = "NavNum";
@@ -252,7 +252,7 @@
       )>;
     };
 
-    // 23.  Gaming Symbols layer -- WIP
+    // 25.  Gaming Symbols layer -- WIP
     //
     gaming_symbols_layer: gaming_symbols_layer {
       display-name = "Symbols";
@@ -264,7 +264,7 @@
       )>;
     };
 
-          // 24. Functions layer --
+    // 26. Functions layer --
     //                     --
     Functions {
             label = "Functions";
@@ -277,7 +277,7 @@
             >;
         };
 
-    // 25. BlueTooth layer --
+    // 27. BlueTooth layer --
     //                    --
     BT {
             label = "BT";
