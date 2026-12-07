@@ -22,8 +22,9 @@ manifest:
 # Nice View Gem
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    - name: m165437 #new entry
-      url-base: https://github.com/M165437 #new entry
+# nice_oled and nice_epaper + report central information on peripheral screen
+    - name: m165437
+      url-base: https://github.com/M165437
 # slide show
     - name: galvanical
       url-base: https://github.com/Galvanical
@@ -88,11 +89,11 @@ manifest:
     - name: zmk-nice-oled
       remote: mctechnology17
       revision: zmk-v0.4
-
+     # Poukr afficher les informations du central sur un peripheral
     - name: zmk-peripheral-status-sync
       remote: mctechnology17
       revision: zmk-v0.4
-    # pour passer les split en 2.4gHz
+    # pour passer les split en 2.4gHz (pas réussi à le faire fonctionner)
     - name: zmk-split-esb
       remote: eg0n
       revision: main
@@ -101,7 +102,7 @@ manifest:
     - name: nice-view-gem
       remote: m165437
       revision: main
-    # Slide show
+    # Slide show, s’utilise en remplaçant nice_view par nice_view_custom
     - name: hammerbeam-slideshow
       remote: galvanical
       revision: main

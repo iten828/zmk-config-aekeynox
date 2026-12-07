@@ -14,13 +14,15 @@
 #define EL_NUM_NAV_LAYER  17
 #define EL_SNUM_NAV_LAYER 18
 #define EL_NUM_ROW_LAYER  19
+#define EL_GREC_LAYER     20
+#define EL_CURRENCY_LAYER 21
 
-#define GAME_LAYER        20
-#define G_NUM_ROW_LAYER   21
-#define G_NAVNUM_LAYER    22
-#define G_SYMBOLS_LAYER   23
-#define FUNCTION_LAYER    24
-#define BT                25
+#define GAME_LAYER        22
+#define G_NUM_ROW_LAYER   23
+#define G_NAVNUM_LAYER    24
+#define G_SYMBOLS_LAYER   25
+#define FUNCTION_LAYER    26
+#define BT                27
 
 /**
  * Home Rew
