@@ -129,7 +129,7 @@
             label = "ssym";
             display-name = "ShfSym";
             bindings = <
- &kp FR_CIRC  &none  &none  &none  &a01xx K3 K7         &none        &none         &a02xx K1 K5  &none         &none   // ‰,×
+ &kp FR_CIRC  &none  &none  &mo EL_CURRENCY_LAYER   &a01xx K3 K7         &none        &none         &a02xx K1 K5  &none         &none   // ‰,×
  &none        &none  &none  &none  &none                &none        &a01xx K7 K7  &a01xx K7 K5  &a02xx K4 K7  &none   // ±,¯,÷
  &kp FR_TILD  &none  &none  &none  &none                &a2xx K2 K1  &a01xx K7 K2  &none         &kp FR_COLN   &none   // ¦,¬,:
                      &trans &trans &trans               &trans       &a01xx K6 K0  &trans
@@ -189,6 +189,7 @@
 //---------------------------------- TODO
     // 20. Ergol Greek layer  --
     //                        -- 1dk+g
+    // probably not possible, not in standard altcodes
     // will need shift greek layer too…
     ergol_greek_layer {
             label = "Greek";
@@ -206,10 +207,10 @@
     ergol_currency_layer {
       display-name = "Currency";
       bindings = <
- &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &a1xx K5 K7
- &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
- &trans  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
-                 &trans  &trans  &trans       &trans  &trans  &trans
+ &none  &a1xx K6 K2  &none  &none  &none       &none  &none  &none  &none  &a1xx K6 K5
+ &none  &none  &none  &none  &a1xx K3 K1       &a1xx K6 K3  &none  &none  &none  &none
+ &none  &none  &none  &none  &none       &none  &none  &none  &none  &none
+                 &none  &none  &none       &none  &a1xx K6 K4  &none
            >;
         };
 
