@@ -427,7 +427,7 @@
                 <&kp LALT>;
         };
 
-        a09xx: a09xx {
+        a9xx: a9xx {
             compatible = "zmk,behavior-macro-two-param";
             #binding-cells = <2>;
             wait-ms = <10>;
@@ -435,8 +435,6 @@
             bindings =
                 <&macro_press>,
                 <&kp LALT>,
-                <&macro_tap>,
-                <&kp KP_N0>,
                 <&macro_tap>,
                 <&kp KP_N9 &macro_param_1to1>,
                 <&macro_tap>,

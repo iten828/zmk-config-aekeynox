@@ -196,7 +196,7 @@
             display-name = "Greek";
             bindings = <
  &trans       &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
- &a09xx K4 K5  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
+ &a9xx K4 K5  &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
  &trans       &trans  &trans  &trans  &trans       &trans  &trans  &trans  &trans  &trans
                       &trans  &trans  &trans       &trans  &trans  &trans
             >;
