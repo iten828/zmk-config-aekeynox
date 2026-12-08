@@ -427,6 +427,27 @@
                 <&kp LALT>;
         };
 
+        a09xx: a09xx {
+            compatible = "zmk,behavior-macro-two-param";
+            #binding-cells = <2>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings =
+                <&macro_press>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp KP_N0>,
+                <&macro_tap>,
+                <&kp KP_N9 &macro_param_1to1>,
+                <&macro_tap>,
+                <&kp MACRO_PLACEHOLDER &macro_param_2to1>,
+                <&macro_tap>,
+                <&kp MACRO_PLACEHOLDER>,
+                <&macro_release>,
+                <&kp LALT>;
+        };
+
+
         insec: insec {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -454,7 +475,7 @@
         bt_prof0: bt_prof0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = 
+            bindings =
                 <&macro_press &bt BT_SEL 0>
                 ,<&macro_press &to WIN_DFT>;
         };
@@ -462,7 +483,7 @@
         bt_prof1: bt_prof1 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = 
+            bindings =
                 <&macro_press &bt BT_SEL 1>
                 ,<&macro_press &to OSX_DFT>;
         };
@@ -470,7 +491,7 @@
         bt_prof2: bt_prof2 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = 
+            bindings =
                 <&macro_press &bt BT_SEL 2>
                 ,<&macro_press &to WIN_DFT>;
         };
