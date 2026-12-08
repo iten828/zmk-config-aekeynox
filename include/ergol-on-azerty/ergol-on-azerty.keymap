@@ -196,7 +196,7 @@
             label = "Greek";
             display-name = "Greek";
             bindings = <
- &x9xx K6 K7  &none        &a9xx K5 K9  &a9xx K6 K0  &a9xx K6 K9    &a9xx K5 K2   &kp FR_MICR  &a9xx K4 K8  &none        &a9xx K6 K8 // χ, ,ο,π,ω,   θ,μ,δ, ,ψ
+ &a9xx K6 K7  &none        &a9xx K5 K9  &a9xx K6 K0  &a9xx K6 K9    &a9xx K5 K2   &kp FR_MICR  &a9xx K4 K8  &none        &a9xx K6 K8 // χ, ,ο,π,ω,   θ,μ,δ, ,ψ
  &a9xx K4 K5  &a9xx K5 K5  &a9xx K4 K9  &a9xx K4 K9  &a9xx K5 K8    &a9xx K5 K5   &a9xx K6 K1  &a9xx K6 K4  &a9xx K5 K3  &a9xx K6 K5 // α,σ,ε,ν,φ    λ,ρ,τ,ι,υ
  &a9xx K5 K0  &a9xx K5 K8  &none        &none        &a9xx K4 K6    &none         &a9xx K5 K1  &a9xx K4 K7  &none        &a9xx K5 K4 // ζ,ξ, , ,β     ,η,γ, ,κ
                            &none        &none        &none          &none         &kp FR_MICR  &none
