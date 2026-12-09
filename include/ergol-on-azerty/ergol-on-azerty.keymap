@@ -130,9 +130,9 @@
             display-name = "ShfSym";
             bindings = <
  &kp FR_CIRC  &none  &none  &sl EL_CURRENCY_LAYER   &a01xx K3 K7         &none        &none         &a02xx K1 K5  &none         &none   // ‰,×
- &none        &none  &none  &none  &none                &none        &a01xx K7 K7  &a01xx K7 K5  &a02xx K4 K7  &none   // ±,¯,÷
- &kp FR_TILD  &none  &none  &none  &none                &a2xx K2 K1  &a01xx K7 K2  &none         &kp FR_COLN   &none   // ¦,¬,:
-                     &trans &trans &trans               &trans       &a01xx K6 K0  &trans
+ &none        &none  &none  &none                   &none                &none        &a01xx K7 K7  &a01xx K7 K5  &a02xx K4 K7  &none   // ±,¯,÷
+ &kp FR_TILD  &none  &none  &none                   &none                &a2xx K2 K1  &a01xx K7 K2  &none         &kp FR_COLN   &none   // ¦,¬,:
+                     &trans &trans                  &trans               &trans       &a01xx K6 K0  &trans
             >;
         };
 
@@ -189,17 +189,17 @@
 //---------------------------------- TODO
     // 20. Ergol Greek layer  --
     //                        -- 1dk+g
-    // not in standard altcodes, it works on Wordⓡ, Outlookⓡ, Notesⓡ, but not
+    // not in standard altcodes, it works on Wordⓡ, Outlookⓡ, OneNoteⓡ, but not
     // in most applications (Teamsⓡ, Notepadⓡ, Edgeⓡ,…)
     // shift greek layer needed…
     ergol_greek_layer {
             label = "Greek";
             display-name = "Greek";
             bindings = <
- &a9xx K6 K7  &none        &a9xx K5 K9  &a9xx K6 K0  &a9xx K6 K9    &a9xx K5 K2   &kp FR_MICR  &a9xx K4 K8  &none        &a9xx K6 K8 // χ, ,ο,π,ω,   θ,μ,δ, ,ψ
- &a9xx K4 K5  &a9xx K5 K5  &a9xx K4 K9  &a9xx K4 K9  &a9xx K5 K8    &a9xx K5 K5   &a9xx K6 K1  &a9xx K6 K4  &a9xx K5 K3  &a9xx K6 K5 // α,σ,ε,ν,φ    λ,ρ,τ,ι,υ
- &a9xx K5 K0  &a9xx K5 K8  &none        &none        &a9xx K4 K6    &none         &a9xx K5 K1  &a9xx K4 K7  &none        &a9xx K5 K4 // ζ,ξ, , ,β     ,η,γ, ,κ
-                           &none        &none        &none          &none         &kp FR_MICR  &none
+ &a9xx K6 K7  &none        &a9xx K5 K9  &a9xx K6 K0  &a9xx K6 K9       &a9xx K5 K2   &kp FR_MICR  &a9xx K4 K8  &none        &a9xx K6 K8 // χ, ,ο,π,ω,   θ,μ,δ, ,ψ
+ &a9xx K4 K5  &a9xx K5 K5  &a9xx K4 K9  &a9xx K5 K7  &a9xx K6 K6       &a9xx K5 K5   &a9xx K6 K1  &a9xx K6 K4  &a9xx K5 K3  &a9xx K6 K5 // α,σ,ε,ν,φ    λ,ρ,τ,ι,υ
+ &a9xx K5 K0  &a9xx K5 K8  &none        &none        &a9xx K4 K6       &none         &a9xx K5 K1  &a9xx K4 K7  &none        &a9xx K5 K4 // ζ,ξ, , ,β     ,η,γ, ,κ
+                           &none        &none        &none             &none         &kp FR_MICR  &none
             >;
         };
 //---------------------------------- TODO
@@ -208,10 +208,10 @@
     ergol_currency_layer {
       display-name = "Currency";
       bindings = <
- &none  &a01xx K6 K2  &none  &none  &none              &none         &none  &none  &none  &a01xx K6 K5 // ¢,¥
- &none  &kp FR_EURO   &none  &none  &a01xx K3 K1       &a01xx K6 K3  &none  &none  &none  &none        // €,ƒ,£
- &none  &none         &none  &none  &none              &none         &none  &none  &none  &none
-                      &none  &none  &none              &none         &a01xx K6 K4  &none               // ¤
+ &none  &a01xx K6 K2  &none        &none  &none              &none         &none        &none  &none  &a01xx K6 K5 // ¢,¥
+ &none  &none         &kp FR_EURO  &none  &a01xx K3 K1       &a01xx K6 K3  &none        &none  &none  &none        // €,ƒ,£
+ &none  &none         &none        &none  &none              &none         &none        &none  &none  &none
+                      &none        &none  &none              &none         &kp FR_CURR  &none               // ¤
            >;
         };
 
