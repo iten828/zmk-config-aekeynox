@@ -186,10 +186,9 @@
             >;
         };
 
-//---------------------------------- TODO
     // 20. Ergol Greek layer  --
-    //                        -- 1dk+g
-    // not in standard altcodes, it works on Wordⓡ, Outlookⓡ, OneNoteⓡ, but not
+    //                        -- 1DK+g
+    // not in standard CP1252 altcodes, it works on Wordⓡ, Outlookⓡ, OneNoteⓡ, but not
     // in most applications (Teamsⓡ, Notepadⓡ, Edgeⓡ,…)
     // shift greek layer needed…
     ergol_greek_layer {
@@ -197,29 +196,28 @@
             display-name = "Greek";
             bindings = <
  &a9xx K6 K7  &none        &a9xx K5 K9  &a9xx K6 K0  &a9xx K6 K9       &a9xx K5 K2   &kp FR_MICR  &a9xx K4 K8  &none        &a9xx K6 K8 // χ, ,ο,π,ω,   θ,μ,δ, ,ψ
- &a9xx K4 K5  &a9xx K5 K5  &a9xx K4 K9  &a9xx K5 K7  &a9xx K6 K6       &a9xx K5 K5   &a9xx K6 K1  &a9xx K6 K4  &a9xx K5 K3  &a9xx K6 K5 // α,σ,ε,ν,φ    λ,ρ,τ,ι,υ
+ &a9xx K4 K5  &a9xx K6 K3  &a9xx K4 K9  &a9xx K5 K7  &a9xx K6 K6       &a9xx K5 K5   &a9xx K6 K1  &a9xx K6 K4  &a9xx K5 K3  &a9xx K6 K5 // α,σ,ε,ν,φ    λ,ρ,τ,ι,υ
  &a9xx K5 K0  &a9xx K5 K8  &none        &none        &a9xx K4 K6       &none         &a9xx K5 K1  &a9xx K4 K7  &none        &a9xx K5 K4 // ζ,ξ, , ,β     ,η,γ, ,κ
                            &none        &none        &none             &none         &kp FR_MICR  &none
             >;
         };
-//---------------------------------- TODO
     // 21. Monetary layer --
-    //                    -- SHIFT+ALTGR-p
+    //                    -- SHIFT+ALTGR+p
     ergol_currency_layer {
       display-name = "Currency";
       bindings = <
  &none  &a01xx K6 K2  &none        &none  &none              &none         &none        &none  &none  &a01xx K6 K5 // ¢,¥
  &none  &none         &kp FR_EURO  &none  &a01xx K3 K1       &a01xx K6 K3  &none        &none  &none  &none        // €,ƒ,£
  &none  &none         &none        &none  &none              &none         &none        &none  &none  &none
-                      &none        &none  &none              &none         &kp FR_CURR  &none               // ¤
+                      &none        &none  &none              &none         &kp FR_CURR  &none                      // ¤
            >;
         };
 
 // Common layers -----------------------------------------------------------------------------------------------
 
     // 22.Gaming layer -- WIP
-    //                 --
-    //                 --
+    //                 -- I’m using it for dota2
+    //                 -- more test needed on other games
     gaming_layer {
             label = "Gaming";
             display-name = "Gaming";
